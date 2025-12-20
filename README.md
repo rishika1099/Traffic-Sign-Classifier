@@ -7,12 +7,6 @@
 
 A deep learning model for classifying German traffic signs using **VGG16 Transfer Learning and Fine-Tuning**, achieving **98% accuracy** on the test set.
 
-## 🌐 Live Demo
-
-🚀 **Try it here:** [Traffic Sign Classifier](https://huggingface.co/spaces/rm4318/Traffic_Sign_Classifier)
-
-Upload a German traffic sign image and get instant classification with confidence scores!
-
 ---
 
 ## 📊 Project Overview
